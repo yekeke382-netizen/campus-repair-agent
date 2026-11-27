@@ -162,7 +162,7 @@
     "config": "normal",
     "category": "水管与用水设施",
     "confidence": 0.7903359322100896,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -173,7 +173,7 @@
     "config": "normal",
     "category": "水管与用水设施",
     "confidence": 0.7903359322100896,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -184,7 +184,7 @@
     "config": "normal",
     "category": "空调与通风",
     "confidence": 0.39164067295876537,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -197,7 +197,7 @@
     "config": "normal",
     "category": "空调与通风",
     "confidence": 0.39164067295876537,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "自动分流",
     "reasons": []
   },
