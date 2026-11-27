@@ -809,7 +809,7 @@
     "method": "agent",
     "category": "水管与用水设施",
     "confidence": 0.6789583139289429,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -823,7 +823,7 @@
     "method": "agent",
     "category": "水管与用水设施",
     "confidence": 0.6969255286579619,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -837,7 +837,7 @@
     "method": "agent",
     "category": "水管与用水设施",
     "confidence": 0.6619435690024101,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -851,7 +851,7 @@
     "method": "agent",
     "category": "水管与用水设施",
     "confidence": 0.6619435690024101,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -865,7 +865,7 @@
     "method": "agent",
     "category": "水管与用水设施",
     "confidence": 0.6619435690024101,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -879,7 +879,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.4198335983072667,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -895,7 +895,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.4238745947485213,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -911,7 +911,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.416486153520662,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -927,7 +927,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.416486153520662,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -943,7 +943,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.416486153520662,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -959,7 +959,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.45234573374513826,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -975,7 +975,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.5219734248800095,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -991,7 +991,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.4972127270473139,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1007,7 +1007,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.49142351514858473,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1023,7 +1023,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.4972127270473139,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1039,7 +1039,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.49881436839164467,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1055,7 +1055,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.5103864531016733,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1071,7 +1071,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.48868841787768935,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1087,7 +1087,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.48868841787768935,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1103,7 +1103,7 @@
     "method": "agent",
     "category": "电气与照明",
     "confidence": 0.48868841787768935,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1119,7 +1119,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.6331682893295579,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1133,7 +1133,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.6768794940894556,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1147,7 +1147,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.6608191585823033,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1161,7 +1161,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.6608191585823032,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1175,7 +1175,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.6608191585823032,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1189,7 +1189,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.37537412564128664,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1205,7 +1205,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.3843615136951233,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1221,7 +1221,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.37054593664554974,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1237,7 +1237,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.36613236844216945,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1253,7 +1253,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.37054593664554974,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1269,7 +1269,7 @@
     "method": "agent",
     "category": "空调与通风",
     "confidence": 0.427715508416403,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1285,7 +1285,7 @@
     "method": "agent",
     "category": "空调与通风",
     "confidence": 0.43985448111968356,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1301,7 +1301,7 @@
     "method": "agent",
     "category": "空调与通风",
     "confidence": 0.41834254901520324,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1317,7 +1317,7 @@
     "method": "agent",
     "category": "空调与通风",
     "confidence": 0.41834254901520324,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1333,7 +1333,7 @@
     "method": "agent",
     "category": "空调与通风",
     "confidence": 0.41834254901520324,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1349,7 +1349,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.5850987234200686,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1365,7 +1365,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.5944008834952519,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1381,7 +1381,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.5783563563920829,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1397,7 +1397,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.5783563563920829,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1413,7 +1413,7 @@
     "method": "agent",
     "category": "门窗与家具",
     "confidence": 0.5783563563920829,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "人工复核",
     "reasons": [
       "模型置信度低于验证集阈值"
@@ -1429,7 +1429,7 @@
     "method": "no_threshold",
     "category": "水管与用水设施",
     "confidence": 0.6789583139289429,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1443,7 +1443,7 @@
     "method": "no_threshold",
     "category": "水管与用水设施",
     "confidence": 0.6969255286579619,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1457,7 +1457,7 @@
     "method": "no_threshold",
     "category": "水管与用水设施",
     "confidence": 0.6619435690024101,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1471,7 +1471,7 @@
     "method": "no_threshold",
     "category": "水管与用水设施",
     "confidence": 0.6619435690024101,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1485,7 +1485,7 @@
     "method": "no_threshold",
     "category": "水管与用水设施",
     "confidence": 0.6619435690024101,
-    "position": "演示水务维修岗",
+    "position": "水暖维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1499,7 +1499,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.4198335983072667,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1513,7 +1513,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.4238745947485213,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1527,7 +1527,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.416486153520662,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1541,7 +1541,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.416486153520662,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1555,7 +1555,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.416486153520662,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1569,7 +1569,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.45234573374513826,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1583,7 +1583,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.5219734248800095,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1597,7 +1597,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.4972127270473139,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1611,7 +1611,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.49142351514858473,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1625,7 +1625,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.4972127270473139,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1639,7 +1639,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.49881436839164467,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1653,7 +1653,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.5103864531016733,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1667,7 +1667,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.48868841787768935,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1681,7 +1681,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.48868841787768935,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1695,7 +1695,7 @@
     "method": "no_threshold",
     "category": "电气与照明",
     "confidence": 0.48868841787768935,
-    "position": "演示电工岗",
+    "position": "电气维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1709,7 +1709,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.6331682893295579,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1723,7 +1723,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.6768794940894556,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1737,7 +1737,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.6608191585823033,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1751,7 +1751,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.6608191585823032,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1765,7 +1765,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.6608191585823032,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1779,7 +1779,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.37537412564128664,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1793,7 +1793,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.3843615136951233,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1807,7 +1807,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.37054593664554974,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1821,7 +1821,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.36613236844216945,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1835,7 +1835,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.37054593664554974,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1849,7 +1849,7 @@
     "method": "no_threshold",
     "category": "空调与通风",
     "confidence": 0.427715508416403,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1863,7 +1863,7 @@
     "method": "no_threshold",
     "category": "空调与通风",
     "confidence": 0.43985448111968356,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1877,7 +1877,7 @@
     "method": "no_threshold",
     "category": "空调与通风",
     "confidence": 0.41834254901520324,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1891,7 +1891,7 @@
     "method": "no_threshold",
     "category": "空调与通风",
     "confidence": 0.41834254901520324,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1905,7 +1905,7 @@
     "method": "no_threshold",
     "category": "空调与通风",
     "confidence": 0.41834254901520324,
-    "position": "演示暖通维修岗",
+    "position": "暖通维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1919,7 +1919,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.5850987234200686,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1933,7 +1933,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.5944008834952519,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1947,7 +1947,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.5783563563920829,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1961,7 +1961,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.5783563563920829,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   },
@@ -1975,7 +1975,7 @@
     "method": "no_threshold",
     "category": "门窗与家具",
     "confidence": 0.5783563563920829,
-    "position": "演示木工维修岗",
+    "position": "门窗家具维修组",
     "status": "自动分流",
     "reasons": []
   }
