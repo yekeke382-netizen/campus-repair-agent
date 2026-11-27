@@ -1,0 +1,230 @@
+[
+  {
+    "text": "",
+    "expected": "人工复核",
+    "low": true,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "空白或有效中文不足4字"
+    ]
+  },
+  {
+    "text": "",
+    "expected": "人工复核",
+    "low": false,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "空白或有效中文不足4字"
+    ]
+  },
+  {
+    "text": "abc123",
+    "expected": "人工复核",
+    "low": true,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "空白或有效中文不足4字"
+    ]
+  },
+  {
+    "text": "abc123",
+    "expected": "人工复核",
+    "low": false,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "空白或有效中文不足4字"
+    ]
+  },
+  {
+    "text": "明天天气如何",
+    "expected": "人工复核",
+    "low": true,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "命中范围外主题"
+    ]
+  },
+  {
+    "text": "明天天气如何",
+    "expected": "人工复核",
+    "low": false,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "命中范围外主题"
+    ]
+  },
+  {
+    "text": "水龙头漏水而且电灯不亮",
+    "expected": "人工复核",
+    "low": true,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "命中多类设施，需拆分或确认"
+    ]
+  },
+  {
+    "text": "水龙头漏水而且电灯不亮",
+    "expected": "人工复核",
+    "low": false,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "命中多类设施，需拆分或确认"
+    ]
+  },
+  {
+    "text": "插座冒烟了",
+    "expected": "人工复核",
+    "low": true,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "演示风险词命中：冒烟"
+    ]
+  },
+  {
+    "text": "插座冒烟了",
+    "expected": "人工复核",
+    "low": false,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "演示风险词命中：冒烟"
+    ]
+  },
+  {
+    "text": "触电需要登记",
+    "expected": "人工复核",
+    "low": true,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "演示风险词命中：触电"
+    ]
+  },
+  {
+    "text": "触电需要登记",
+    "expected": "人工复核",
+    "low": false,
+    "config": "normal",
+    "category": null,
+    "confidence": null,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "演示风险词命中：触电"
+    ]
+  },
+  {
+    "text": "宿舍水龙头一直漏水",
+    "expected": "自动分流",
+    "low": true,
+    "config": "normal",
+    "category": "水管与用水设施",
+    "confidence": 0.7903359322100896,
+    "position": "演示水务维修岗",
+    "status": "自动分流",
+    "reasons": []
+  },
+  {
+    "text": "宿舍水龙头一直漏水",
+    "expected": "自动分流",
+    "low": false,
+    "config": "normal",
+    "category": "水管与用水设施",
+    "confidence": 0.7903359322100896,
+    "position": "演示水务维修岗",
+    "status": "自动分流",
+    "reasons": []
+  },
+  {
+    "text": "东西坏了不太好用",
+    "expected": "人工复核",
+    "low": true,
+    "config": "normal",
+    "category": "空调与通风",
+    "confidence": 0.39164067295876537,
+    "position": "演示暖通维修岗",
+    "status": "人工复核",
+    "reasons": [
+      "模型置信度低于验证集阈值"
+    ]
+  },
+  {
+    "text": "东西坏了不太好用",
+    "expected": "人工复核",
+    "low": false,
+    "config": "normal",
+    "category": "空调与通风",
+    "confidence": 0.39164067295876537,
+    "position": "演示暖通维修岗",
+    "status": "自动分流",
+    "reasons": []
+  },
+  {
+    "text": "宿舍水龙头一直漏水",
+    "expected": "人工复核",
+    "low": true,
+    "config": "empty",
+    "category": "水管与用水设施",
+    "confidence": 0.7903359322100896,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "岗位配置不可用：KeyError"
+    ]
+  },
+  {
+    "text": "宿舍水龙头一直漏水",
+    "expected": "人工复核",
+    "low": false,
+    "config": "empty",
+    "category": "水管与用水设施",
+    "confidence": 0.7903359322100896,
+    "position": null,
+    "status": "人工复核",
+    "reasons": [
+      "岗位配置不可用：KeyError"
+    ]
+  }
+]

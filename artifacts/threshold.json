@@ -1,0 +1,36 @@
+{
+  "selected": 0.6,
+  "candidates": [
+    {
+      "threshold": 0.3,
+      "coverage": 1.0,
+      "error": 0.5
+    },
+    {
+      "threshold": 0.4,
+      "coverage": 0.55,
+      "error": 0.7272727272727273
+    },
+    {
+      "threshold": 0.5,
+      "coverage": 0.375,
+      "error": 0.6666666666666666
+    },
+    {
+      "threshold": 0.6,
+      "coverage": 0.025,
+      "error": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "coverage": 0.0,
+      "error": null
+    },
+    {
+      "threshold": 0.8,
+      "coverage": 0.0,
+      "error": null
+    }
+  ],
+  "criterion": "验证集自动错误率<=10%时覆盖率最大，同覆盖取最高阈值；无可行候选取0.8"
+}

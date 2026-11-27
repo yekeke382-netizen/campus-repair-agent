@@ -1,0 +1,7 @@
+{
+  "result": "PASS",
+  "normal_and_confirmed": [
+    "Skip to main content\nDeploy\n校园报修工单分流 Agent\n\n本地模拟演示 · 不发送真实工单 · 不用于实际紧急判断\n\n示例输入\n\n报修描述\n\n提交报修\n\n工单建议\n\n预测类别： 水管与用水设施\n\n模型置信度： 0.790\n\n概率未经过校准\n\n建议派单至： 水暖维修组\n\n处理状态： 自动分流\n\n复核原因： 无",
+    "4 options available.\nSkip to main content\nDeploy\n校园报修工单分流 Agent\n\n本地模拟演示 · 不发送真实工单 · 不用于实际紧急判断\n\n示例输入\n\n报修描述\n\n提交报修\n\n工单建议\n\n优先人工处理：演示风险词触发\n\n确认后的类别： 电气与照明\n\n分类方式： 人工确认\n\n模型置信度： 不适用（风险词触发，已跳过模型预测）\n\n建议派单至： 电气维修组\n\n处理状态： 人工已确认\n\n原复核原因： 演示风险词命中：冒烟"
+  ]
+}

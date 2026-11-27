@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html",
+    "bytes": 157681,
+    "status": "已下载核验"
+  },
+  {
+    "id": 2,
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html",
+    "status": "<urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>"
+  },
+  {
+    "id": 3,
+    "url": "https://scikit-learn.org/stable/modules/generated/sklearn.pipeline.Pipeline.html",
+    "bytes": 198934,
+    "status": "已下载核验"
+  },
+  {
+    "id": 4,
+    "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+    "bytes": 438145,
+    "status": "已下载核验"
+  },
+  {
+    "id": 5,
+    "url": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/COPYING",
+    "bytes": 1532,
+    "status": "已下载核验"
+  },
+  {
+    "id": 6,
+    "url": "https://raw.githubusercontent.com/streamlit/streamlit/develop/LICENSE",
+    "bytes": 11358,
+    "status": "已下载核验"
+  },
+  {
+    "id": 7,
+    "url": "https://docs.streamlit.io/develop/api-reference",
+    "bytes": 456304,
+    "status": "已下载核验"
+  }
+]
